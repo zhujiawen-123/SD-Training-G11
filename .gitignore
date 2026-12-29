@@ -17,3 +17,5 @@ build/
 
 # 课程轨迹文件必须提交（结课交付物），不得加入此文件
 # docs/trace/ 不排除
+data/
+.trace-iter

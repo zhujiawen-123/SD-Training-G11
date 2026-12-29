@@ -1,0 +1,10 @@
+{"t":"2026-12-29T03:25:16.038Z","iter":1,"who":"system","kind":"verify","cmd":"ac-coverage --iter 1","result":"red","waived":0,"h":"91ed5b71f782d835"}
+{"t":"2026-12-29T03:26:21.471Z","iter":1,"who":"system","kind":"verify","cmd":"ac-coverage --iter 1","result":"green","waived":0,"h":"9e0feb65dff0064c"}
+{"t":"2026-12-29T03:28:50.867Z","iter":1,"who":"human","kind":"instruction","text":"朱佳文：迭代1开工，按闸门A1实现垂直切片，先写验收测试再实现","h":"c8872d036a1b327f"}
+{"t":"2026-12-29T03:28:50.917Z","iter":1,"who":"system","kind":"verify","cmd":"pnpm exec vitest run (红阶段: routes空壳)","result":"red","h":"0b17118111c22586"}
+{"t":"2026-12-29T03:28:50.968Z","iter":1,"who":"system","kind":"verify","cmd":"pnpm exec vitest run (恢复实现)","result":"green","h":"eedaabe4e9e1f514"}
+{"t":"2026-12-29T03:28:51.017Z","iter":1,"who":"system","kind":"verify","cmd":"变异1: reportTemperature放行任意状态 -> AC-3.4红","result":"red","h":"9d7e39de7efcce96"}
+{"t":"2026-12-29T03:28:51.064Z","iter":1,"who":"system","kind":"verify","cmd":"变异2: assignTask不置占用 -> AC-1.1红(连带AC-2.1)","result":"red","h":"9e24b247a42e93f0"}
+{"t":"2026-12-29T03:28:51.109Z","iter":1,"who":"human","kind":"correction","text":"朱佳文：测试顺序先绿后红执行反了，要求重放红-绿-变异并留证；B2已记录","h":"1e763cdfef0ff0fb"}
+{"t":"2026-12-29T03:28:51.156Z","iter":1,"who":"human","kind":"correction","text":"张耀扬：evidence.md变异记录缺AC编号被ac-coverage拦下，补ev AC-x.y mutation格式","h":"4da554f060753e36"}
+{"t":"2026-12-29T03:28:51.204Z","iter":1,"who":"system","kind":"verify","cmd":"node tools/ac-coverage.mjs --iter 1","result":"green","h":"251ad5de99190e89"}
